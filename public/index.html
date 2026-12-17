@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
 <title>Esra Pirim</title>
-<meta name="claude:search" content="Portfolio website for Esra Pirim showing fashion editorials and portrait series in a staggered white grid with small captions. Visitors browse the work and open each image full screen; editors upload photos, edit captions and series, reorder and save. Similar to a production company or photographer portfolio site.">
+<meta name="claude:search" content="Portfolio website for Esra Pirim with projects for Idyl, Numéro Netherlands and GQ Netherlands: still life and fashion editorials shown in a staggered white grid with small captions. Each project opens on its own page with all its images and a full-screen viewer; editors can upload photos, edit projects and credits, reorder and save. Similar to a production company or photographer portfolio.">
 <meta name="claude:viewport-fit-sides" content="cover">
 <link rel="preconnect" href="https://fonts.googleapis.com"><link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500&family=Inter+Tight:wght@400;600;700&display=swap" rel="stylesheet">
 <style id="css">
@@ -20,30 +20,39 @@ body::before{content:"";position:fixed;inset:0 0 auto;height:env(safe-area-inset
 .mark{font-weight:700;font-size:22px;letter-spacing:-.02em;text-decoration:none;line-height:1}
 nav{display:flex;gap:22px;margin-left:auto}
 nav a{text-decoration:none;padding:10px 0}nav a:hover,nav a[aria-current]{text-decoration:underline;text-underline-offset:3px}
-.intro{padding-block:clamp(40px,9vw,120px) clamp(24px,4vw,56px)}
+.intro{padding-block:clamp(40px,8vw,112px) clamp(28px,5vw,72px)}
 .intro h1{font-size:clamp(40px,8.5vw,128px);line-height:.92;letter-spacing:-.045em;margin:0;font-weight:700}
-.intro p{margin:18px 0 0;color:var(--mute);max-width:46ch}
-.filters{display:flex;flex-wrap:wrap;gap:6px 18px;padding-block:0 28px}
-.filters button{all:unset;cursor:pointer;padding:8px 0;color:var(--mute)}
-.filters button[aria-pressed=true]{color:var(--ink);text-decoration:underline;text-underline-offset:3px}
-.filters button:focus-visible{outline:2px solid var(--acc)}
-.grid{display:grid;grid-template-columns:repeat(12,minmax(0,1fr));column-gap:clamp(12px,1.6vw,24px);row-gap:clamp(28px,4vw,64px);padding-bottom:80px;align-items:start}
+.intro p{margin:18px 0 0;color:var(--mute);max-width:46ch;font-size:17px}
+.index{display:flex;flex-wrap:wrap;gap:4px 28px;margin-top:28px}
+.index a{text-decoration:none;padding:6px 0}.index a:hover{text-decoration:underline;text-underline-offset:3px}
+.index sup{color:var(--mute);font-size:10px;margin-left:3px}
+.proj{padding-bottom:clamp(56px,8vw,120px)}
+.ph{display:flex;flex-wrap:wrap;align-items:baseline;gap:6px 18px;padding-block:16px 22px;border-top:1px solid var(--ink)}
+.ph h2{margin:0;font-size:clamp(22px,2.6vw,34px);letter-spacing:-.03em;line-height:1.05;font-weight:600}
+.ph h2 a{text-decoration:none}.ph h2 a:hover{text-decoration:underline;text-underline-offset:4px}
+.ph .meta{color:var(--mute);font-size:14px}
+.ph .more{margin-left:auto;text-decoration:none;padding:8px 0}.ph .more:hover{text-decoration:underline}
+.grid{display:grid;grid-template-columns:repeat(12,minmax(0,1fr));column-gap:clamp(12px,1.6vw,24px);row-gap:clamp(28px,4vw,64px);align-items:start}
 .t{position:relative}
 .t button.img{all:unset;display:block;cursor:zoom-in;width:100%}
 .t button.img:focus-visible{outline:2px solid var(--acc);outline-offset:3px}
-.t img{display:block;width:100%;height:auto;aspect-ratio:4/5;object-fit:cover;background:var(--panel)}
-.cap{margin-top:8px;font-size:13px;line-height:1.35}
-.cap .mono{font-size:11px;color:var(--mute)}
-.cap b{font-weight:600}.cap span.c{color:var(--mute)}
+.t img{display:block;width:100%;height:auto;background:var(--panel)}
+.cap{margin-top:8px;font-size:13px;line-height:1.35;color:var(--mute)}
+.pt{padding-block:clamp(32px,6vw,88px) clamp(28px,4vw,56px)}
+.pt .back{text-decoration:none;display:inline-block;padding:8px 0;margin-bottom:28px}.pt .back:hover{text-decoration:underline}
+.pt h1{font-size:clamp(40px,7vw,104px);line-height:.95;letter-spacing:-.045em;margin:0;font-weight:700}
+.pt dl{display:grid;grid-template-columns:max-content 1fr;gap:6px 28px;margin:28px 0 0;font-size:15px}
+.pt dt{color:var(--mute)}.pt dd{margin:0}
+.next{display:flex;justify-content:space-between;gap:16px;padding-block:28px 56px;border-top:1px solid var(--line);margin-top:clamp(48px,6vw,96px)}
+.next a{text-decoration:none;padding:8px 0}.next a:hover{text-decoration:underline}
 .empty{grid-column:1/-1;padding:80px 0;color:var(--mute)}
-section.about{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.4fr);gap:40px;padding-block:clamp(48px,8vw,120px);border-top:1px solid var(--line)}
+section.about{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.4fr);gap:40px;padding-block:clamp(48px,8vw,120px);border-top:1px solid var(--ink)}
 .about h2{font-size:clamp(32px,5vw,64px);letter-spacing:-.04em;line-height:1;margin:0}
 .about .bio{font-size:clamp(17px,1.6vw,21px);line-height:1.45;white-space:pre-line;margin:0 0 24px;max-width:38em}
 .about dl{display:grid;grid-template-columns:max-content 1fr;gap:6px 24px;margin:0}
 .about dt{color:var(--mute)}.about dd{margin:0}
 footer{display:flex;flex-wrap:wrap;gap:12px 28px;padding-block:28px 40px;border-top:1px solid var(--line);color:var(--mute)}
 footer span:last-child{margin-left:auto}
-/* lightbox */
 .lb{position:fixed;inset:0;z-index:20;background:var(--bg);display:flex;flex-direction:column}
 .lb .bar{display:flex;align-items:center;gap:16px;padding-top:calc(12px + env(safe-area-inset-top,0px));padding-bottom:12px}
 .lb .bar .ttl{flex:1;font-size:13px}
@@ -53,10 +62,8 @@ footer span:last-child{margin-left:auto}
 .lb figure img{max-height:100%;max-width:100%;width:auto;height:auto;object-fit:contain}
 .btn{all:unset;cursor:pointer;min-height:44px;min-width:44px;display:inline-flex;align-items:center;justify-content:center;padding:0 12px;font:12px/1 "IBM Plex Mono",monospace;text-transform:uppercase}
 .btn:hover{text-decoration:underline}.btn:focus-visible{outline:2px solid var(--acc)}
-.btn.solid{background:var(--ink);color:var(--bg);padding:0 18px}
-.btn.solid:hover{text-decoration:none;opacity:.85}
+.btn.solid{background:var(--ink);color:var(--bg);padding:0 18px}.btn.solid:hover{text-decoration:none;opacity:.85}
 .btn:disabled{opacity:.4;cursor:default}
-/* editor */
 .edbar{position:fixed;left:0;right:0;bottom:0;z-index:15;background:var(--ink);color:var(--bg);display:flex;flex-wrap:wrap;align-items:center;gap:8px 14px;padding-block:10px calc(10px + env(safe-area-inset-bottom,0px))}
 .edbar .btn{color:var(--bg)}.edbar .btn.solid{background:var(--acc);color:#fff}
 .edbar .st{flex:1;font-size:13px;opacity:.8;min-width:160px}
@@ -67,7 +74,7 @@ footer span:last-child{margin-left:auto}
 .ed{background:var(--panel);padding-block:28px;margin-bottom:40px;display:grid;gap:28px}
 .ed h3{margin:0 0 12px;font-size:13px;font-weight:600}
 .ed .rows{display:grid;gap:12px}
-.ed .row{display:grid;grid-template-columns:repeat(auto-fit,minmax(160px,1fr));gap:8px;align-items:end}
+.ed .row{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:8px;align-items:end}
 .ed label{display:grid;gap:4px;font-size:12px;color:var(--mute)}
 .tc{display:flex;flex-wrap:wrap;gap:4px;margin-top:6px;align-items:center}
 .tc select{font:13px "Inter Tight",sans-serif;min-height:44px;flex:1;border:1px solid var(--line);background:var(--bg);color:var(--ink)}
@@ -75,134 +82,146 @@ footer span:last-child{margin-left:auto}
 .t.off img{opacity:.3}
 .t .badge{position:absolute;top:8px;left:8px;background:var(--acc);color:#fff;padding:3px 6px}
 body.editing{padding-bottom:120px}
-@media(max-width:760px){.grid{grid-template-columns:repeat(2,minmax(0,1fr))}.grid .t{grid-column:span 1!important;margin-top:0!important;padding:0!important}.grid .t:nth-child(even){margin-top:48px!important}section.about{grid-template-columns:1fr}nav{gap:16px}.mark{font-size:18px}}
+@media(max-width:760px){.grid{grid-template-columns:repeat(2,minmax(0,1fr))}.grid .t{grid-column:span 1!important;margin-top:0!important;padding:0!important}.grid .t.wide{grid-column:span 2!important}.grid .t:nth-child(4n+2){margin-top:40px!important}section.about{grid-template-columns:1fr}nav{gap:16px}.mark{font-size:18px}.ph .more{margin-left:0}}
 @media(prefers-reduced-motion:reduce){*{scroll-behavior:auto!important}}
 </style>
 </head>
 <body>
 
 <div id="root"></div>
-<script type="application/json" id="state">{"site":{"name":"Esra Pirim","role":"","bio":"","email":"","instagram":""},"series":[{"id":"opposites","title":"Opposites","category":"Editorial","client":"GQ Netherlands","credit":""},{"id":"gijs-blom","title":"Portraits","category":"Editorial","client":"","credit":"Photography Gijs Blom"}],"photos":[{"id":"opposites-01","src":"img/opposites-01.jpg","series":"opposites","name":"Watermarked1.png","from":"dropbox","hidden":false},{"id":"gijs-blom-0751","src":"img/gijs-blom-0751.jpg","series":"gijs-blom","name":"gijs blom0751 esra.jpeg","from":"dropbox","hidden":false},{"id":"opposites-02","src":"img/opposites-02.jpg","series":"opposites","name":"Watermarked4.png","from":"dropbox","hidden":false},{"id":"gijs-blom-0857","src":"img/gijs-blom-0857.jpg","series":"gijs-blom","name":"gijs blom0857 esra.jpeg","from":"dropbox","hidden":false},{"id":"opposites-03","src":"img/opposites-03.jpg","series":"opposites","name":"watermark 3.png","from":"dropbox","hidden":false},{"id":"gijs-blom-0959","src":"img/gijs-blom-0959.jpg","series":"gijs-blom","name":"gijs blom0959 esra.jpeg","from":"dropbox","hidden":false},{"id":"opposites-04","src":"img/opposites-04.jpg","series":"opposites","name":"watermark 4.png","from":"dropbox","hidden":false},{"id":"gijs-blom-0993","src":"img/gijs-blom-0993.jpg","series":"gijs-blom","name":"gijs blom0993 esra.jpeg","from":"dropbox","hidden":false},{"id":"opposites-05","src":"img/opposites-05.jpg","series":"opposites","name":"watermark 5.png","from":"dropbox","hidden":false},{"id":"gijs-blom-0997","src":"img/gijs-blom-0997.jpg","series":"gijs-blom","name":"gijs blom0997 esra.jpeg","from":"dropbox","hidden":false},{"id":"opposites-06","src":"img/opposites-06.jpg","series":"opposites","name":"watermark 6.png","from":"dropbox","hidden":false},{"id":"gijs-blom-1033","src":"img/gijs-blom-1033.jpg","series":"gijs-blom","name":"gijs blom1033 esra.jpeg","from":"dropbox","hidden":false},{"id":"opposites-07","src":"img/opposites-07.jpg","series":"opposites","name":"watermark 7.png","from":"dropbox","hidden":false},{"id":"gijs-blom-1123","src":"img/gijs-blom-1123.jpg","series":"gijs-blom","name":"gijs blom1123 esra.jpeg","from":"dropbox","hidden":false},{"id":"opposites-08","src":"img/opposites-08.jpg","series":"opposites","name":"watermark 8.png","from":"dropbox","hidden":false},{"id":"gijs-blom-1166","src":"img/gijs-blom-1166.jpg","series":"gijs-blom","name":"gijs blom1166 esra.jpeg","from":"dropbox","hidden":false},{"id":"opposites-09","src":"img/opposites-09.jpg","series":"opposites","name":"watermak 9.png","from":"dropbox","hidden":false},{"id":"gijs-blom-1311","src":"img/gijs-blom-1311.jpg","series":"gijs-blom","name":"gijs blom1311 esra.jpeg","from":"dropbox","hidden":false},{"id":"opposites-10","src":"img/opposites-10.jpg","series":"opposites","name":"watermark 10.png","from":"dropbox","hidden":false},{"id":"gijs-blom-1499","src":"img/gijs-blom-1499.jpg","series":"gijs-blom","name":"gijs blom1499 esra.jpeg","from":"dropbox","hidden":false},{"id":"opposites-11","src":"img/opposites-11.jpg","series":"opposites","name":"watermark 11.png","from":"dropbox","hidden":false},{"id":"opposites-12","src":"img/opposites-12.jpg","series":"opposites","name":"watermark 12.png","from":"dropbox","hidden":false}]}</script>
+<script type="application/json" id="state">{"site":{"name":"Esra Pirim","role":"","bio":"","email":"","instagram":""},"series":[{"id":"numero","client":"Numéro Netherlands","title":"Gijs Blom","category":"Cover story","credit":"","cover":"numero-cover"},{"id":"gq","client":"GQ Netherlands","title":"Opposites","category":"Editorial","credit":"","cover":"opposites-01"},{"id":"idyl","client":"Idyl","title":"","category":"Still life","credit":"","cover":"idyl-6527"}],"photos":[{"id":"numero-cover","src":"img/numero-cover.jpg","series":"numero","name":"Numéro/COVER esra.jpeg","from":"dropbox","hidden":false,"w":1602,"h":2000},{"id":"gijs-blom-0727","src":"img/gijs-blom-0727.jpg","series":"numero","name":"Numéro/gijs blom0727 esra.jpeg","from":"dropbox","hidden":false,"w":1600,"h":2000},{"id":"gijs-blom-0751","src":"img/gijs-blom-0751.jpg","series":"numero","name":"Numéro/gijs blom0751 esra.jpeg","from":"dropbox","hidden":false,"w":1600,"h":2000},{"id":"gijs-blom-0857","src":"img/gijs-blom-0857.jpg","series":"numero","name":"Numéro/gijs blom0857 esra.jpeg","from":"dropbox","hidden":false,"w":1600,"h":2000},{"id":"gijs-blom-0912","src":"img/gijs-blom-0912.jpg","series":"numero","name":"Numéro/gijs blom0912 esra.jpeg","from":"dropbox","hidden":false,"w":1600,"h":2000},{"id":"gijs-blom-0959","src":"img/gijs-blom-0959.jpg","series":"numero","name":"Numéro/gijs blom0959 esra.jpeg","from":"dropbox","hidden":false,"w":1600,"h":2000},{"id":"gijs-blom-0993","src":"img/gijs-blom-0993.jpg","series":"numero","name":"Numéro/gijs blom0993 esra.jpeg","from":"dropbox","hidden":false,"w":1600,"h":2000},{"id":"gijs-blom-0997","src":"img/gijs-blom-0997.jpg","series":"numero","name":"Numéro/gijs blom0997 esra.jpeg","from":"dropbox","hidden":false,"w":1600,"h":2000},{"id":"gijs-blom-1033","src":"img/gijs-blom-1033.jpg","series":"numero","name":"Numéro/gijs blom1033 esra.jpeg","from":"dropbox","hidden":false,"w":1600,"h":2000},{"id":"gijs-blom-1123","src":"img/gijs-blom-1123.jpg","series":"numero","name":"Numéro/gijs blom1123 esra.jpeg","from":"dropbox","hidden":false,"w":1600,"h":2000},{"id":"gijs-blom-1166","src":"img/gijs-blom-1166.jpg","series":"numero","name":"Numéro/gijs blom1166 esra.jpeg","from":"dropbox","hidden":false,"w":1600,"h":2000},{"id":"gijs-blom-1251","src":"img/gijs-blom-1251.jpg","series":"numero","name":"Numéro/gijs blom1251 esra.jpeg","from":"dropbox","hidden":false,"w":1600,"h":2000},{"id":"gijs-blom-1311","src":"img/gijs-blom-1311.jpg","series":"numero","name":"Numéro/gijs blom1311 esra.jpeg","from":"dropbox","hidden":false,"w":1414,"h":1767},{"id":"gijs-blom-1356","src":"img/gijs-blom-1356.jpg","series":"numero","name":"Numéro/gijs blom1356 esra.jpeg","from":"dropbox","hidden":false,"w":1600,"h":2000},{"id":"gijs-blom-1363","src":"img/gijs-blom-1363.jpg","series":"numero","name":"Numéro/gijs blom1363 esra.jpeg","from":"dropbox","hidden":false,"w":1600,"h":2000},{"id":"gijs-blom-1369","src":"img/gijs-blom-1369.jpg","series":"numero","name":"Numéro/gijs blom1369 esra.jpeg","from":"dropbox","hidden":false,"w":1600,"h":2000},{"id":"gijs-blom-1374","src":"img/gijs-blom-1374.jpg","series":"numero","name":"Numéro/gijs blom1374 esra.jpeg","from":"dropbox","hidden":false,"w":1600,"h":2000},{"id":"gijs-blom-1499","src":"img/gijs-blom-1499.jpg","series":"numero","name":"Numéro/gijs blom1499 esra.jpeg","from":"dropbox","hidden":false,"w":1600,"h":2000},{"id":"opposites-01","src":"img/opposites-01.jpg","series":"gq","name":"GQ/opposites-01.jpg","from":"dropbox","hidden":false,"w":1080,"h":1350},{"id":"opposites-02","src":"img/opposites-02.jpg","series":"gq","name":"GQ/opposites-02.jpg","from":"dropbox","hidden":false,"w":1080,"h":1350},{"id":"opposites-03","src":"img/opposites-03.jpg","series":"gq","name":"GQ/opposites-03.jpg","from":"dropbox","hidden":false,"w":1080,"h":1350},{"id":"opposites-04","src":"img/opposites-04.jpg","series":"gq","name":"GQ/opposites-04.jpg","from":"dropbox","hidden":false,"w":1080,"h":1350},{"id":"opposites-05","src":"img/opposites-05.jpg","series":"gq","name":"GQ/opposites-05.jpg","from":"dropbox","hidden":false,"w":1080,"h":1350},{"id":"opposites-06","src":"img/opposites-06.jpg","series":"gq","name":"GQ/opposites-06.jpg","from":"dropbox","hidden":false,"w":1080,"h":1350},{"id":"opposites-07","src":"img/opposites-07.jpg","series":"gq","name":"GQ/opposites-07.jpg","from":"dropbox","hidden":false,"w":1080,"h":1350},{"id":"opposites-08","src":"img/opposites-08.jpg","series":"gq","name":"GQ/opposites-08.jpg","from":"dropbox","hidden":false,"w":1080,"h":1350},{"id":"opposites-09","src":"img/opposites-09.jpg","series":"gq","name":"GQ/opposites-09.jpg","from":"dropbox","hidden":false,"w":1080,"h":1350},{"id":"opposites-10","src":"img/opposites-10.jpg","series":"gq","name":"GQ/opposites-10.jpg","from":"dropbox","hidden":false,"w":1080,"h":1350},{"id":"opposites-11","src":"img/opposites-11.jpg","series":"gq","name":"GQ/opposites-11.jpg","from":"dropbox","hidden":false,"w":1080,"h":1350},{"id":"opposites-12","src":"img/opposites-12.jpg","series":"gq","name":"GQ/opposites-12.jpg","from":"dropbox","hidden":false,"w":1080,"h":1350},{"id":"idyl-6499","src":"img/idyl-6499.jpg","series":"idyl","name":"Idyl/IMG_6499 esra.jpeg","from":"dropbox","hidden":false,"w":1334,"h":2000},{"id":"idyl-6500","src":"img/idyl-6500.jpg","series":"idyl","name":"Idyl/IMG_6500 esra.jpeg","from":"dropbox","hidden":false,"w":1383,"h":2000},{"id":"idyl-6501","src":"img/idyl-6501.jpg","series":"idyl","name":"Idyl/IMG_6501 esra.jpeg","from":"dropbox","hidden":false,"w":2000,"h":1383},{"id":"idyl-6502","src":"img/idyl-6502.jpg","series":"idyl","name":"Idyl/IMG_6502 esra.jpeg","from":"dropbox","hidden":false,"w":1334,"h":2000},{"id":"idyl-6503","src":"img/idyl-6503.jpg","series":"idyl","name":"Idyl/IMG_6503 esra.jpeg","from":"dropbox","hidden":false,"w":1334,"h":2000},{"id":"idyl-6504","src":"img/idyl-6504.jpg","series":"idyl","name":"Idyl/IMG_6504 esra.jpeg","from":"dropbox","hidden":false,"w":2000,"h":1334},{"id":"idyl-6505","src":"img/idyl-6505.jpg","series":"idyl","name":"Idyl/IMG_6505 esra.jpeg","from":"dropbox","hidden":false,"w":2000,"h":1334},{"id":"idyl-6506","src":"img/idyl-6506.jpg","series":"idyl","name":"Idyl/IMG_6506 esra.jpeg","from":"dropbox","hidden":false,"w":2000,"h":1383},{"id":"idyl-6507","src":"img/idyl-6507.jpg","series":"idyl","name":"Idyl/IMG_6507 esra.jpeg","from":"dropbox","hidden":false,"w":2000,"h":1334},{"id":"idyl-6508","src":"img/idyl-6508.jpg","series":"idyl","name":"Idyl/IMG_6508 esra.jpeg","from":"dropbox","hidden":false,"w":1334,"h":2000},{"id":"idyl-6509","src":"img/idyl-6509.jpg","series":"idyl","name":"Idyl/IMG_6509 esra.jpeg","from":"dropbox","hidden":false,"w":2000,"h":1383},{"id":"idyl-6510","src":"img/idyl-6510.jpg","series":"idyl","name":"Idyl/IMG_6510 esra.jpeg","from":"dropbox","hidden":false,"w":1334,"h":2000},{"id":"idyl-6511","src":"img/idyl-6511.jpg","series":"idyl","name":"Idyl/IMG_6511 esra.jpeg","from":"dropbox","hidden":false,"w":1334,"h":2000},{"id":"idyl-6512","src":"img/idyl-6512.jpg","series":"idyl","name":"Idyl/IMG_6512 esra.jpeg","from":"dropbox","hidden":false,"w":2000,"h":1334},{"id":"idyl-6513","src":"img/idyl-6513.jpg","series":"idyl","name":"Idyl/IMG_6513 esra.jpeg","from":"dropbox","hidden":false,"w":1383,"h":2000},{"id":"idyl-6514","src":"img/idyl-6514.jpg","series":"idyl","name":"Idyl/IMG_6514 esra.jpeg","from":"dropbox","hidden":false,"w":1334,"h":2000},{"id":"idyl-6515","src":"img/idyl-6515.jpg","series":"idyl","name":"Idyl/IMG_6515 esra.jpeg","from":"dropbox","hidden":false,"w":1334,"h":2000},{"id":"idyl-6516","src":"img/idyl-6516.jpg","series":"idyl","name":"Idyl/IMG_6516 esra.jpeg","from":"dropbox","hidden":false,"w":2000,"h":1334},{"id":"idyl-6517","src":"img/idyl-6517.jpg","series":"idyl","name":"Idyl/IMG_6517 esra.jpeg","from":"dropbox","hidden":false,"w":1334,"h":2000},{"id":"idyl-6518","src":"img/idyl-6518.jpg","series":"idyl","name":"Idyl/IMG_6518 esra.jpeg","from":"dropbox","hidden":false,"w":1334,"h":2000},{"id":"idyl-6519","src":"img/idyl-6519.jpg","series":"idyl","name":"Idyl/IMG_6519 esra.jpeg","from":"dropbox","hidden":false,"w":2000,"h":1383},{"id":"idyl-6520","src":"img/idyl-6520.jpg","series":"idyl","name":"Idyl/IMG_6520 esra.jpeg","from":"dropbox","hidden":false,"w":2000,"h":1383},{"id":"idyl-6521","src":"img/idyl-6521.jpg","series":"idyl","name":"Idyl/IMG_6521 esra.jpeg","from":"dropbox","hidden":false,"w":2000,"h":1334},{"id":"idyl-6522","src":"img/idyl-6522.jpg","series":"idyl","name":"Idyl/IMG_6522 esra.jpeg","from":"dropbox","hidden":false,"w":2000,"h":1334},{"id":"idyl-6523","src":"img/idyl-6523.jpg","series":"idyl","name":"Idyl/IMG_6523 esra.jpeg","from":"dropbox","hidden":false,"w":1334,"h":2000},{"id":"idyl-6524","src":"img/idyl-6524.jpg","series":"idyl","name":"Idyl/IMG_6524 esra.jpeg","from":"dropbox","hidden":false,"w":2000,"h":1383},{"id":"idyl-6525","src":"img/idyl-6525.jpg","series":"idyl","name":"Idyl/IMG_6525 esra.jpeg","from":"dropbox","hidden":false,"w":1334,"h":2000},{"id":"idyl-6526","src":"img/idyl-6526.jpg","series":"idyl","name":"Idyl/IMG_6526 esra.jpeg","from":"dropbox","hidden":false,"w":2000,"h":1334},{"id":"idyl-6527","src":"img/idyl-6527.jpg","series":"idyl","name":"Idyl/IMG_6527 esra.jpeg","from":"dropbox","hidden":false,"w":1334,"h":2000},{"id":"idyl-6528","src":"img/idyl-6528.jpg","series":"idyl","name":"Idyl/IMG_6528 esra.jpeg","from":"dropbox","hidden":false,"w":1334,"h":2000},{"id":"idyl-6529","src":"img/idyl-6529.jpg","series":"idyl","name":"Idyl/IMG_6529 esra.jpeg","from":"dropbox","hidden":false,"w":1334,"h":2000},{"id":"idyl-6530","src":"img/idyl-6530.jpg","series":"idyl","name":"Idyl/IMG_6530 esra.jpeg","from":"dropbox","hidden":false,"w":1383,"h":2000},{"id":"idyl-6531","src":"img/idyl-6531.jpg","series":"idyl","name":"Idyl/IMG_6531 esra.jpeg","from":"dropbox","hidden":false,"w":2000,"h":1383},{"id":"idyl-6532","src":"img/idyl-6532.jpg","series":"idyl","name":"Idyl/IMG_6532 esra.jpeg","from":"dropbox","hidden":false,"w":1383,"h":2000},{"id":"idyl-6533","src":"img/idyl-6533.jpg","series":"idyl","name":"Idyl/IMG_6533 esra.jpeg","from":"dropbox","hidden":false,"w":1334,"h":2000},{"id":"idyl-6534","src":"img/idyl-6534.jpg","series":"idyl","name":"Idyl/IMG_6534 esra.jpeg","from":"dropbox","hidden":false,"w":2000,"h":1334},{"id":"idyl-6535","src":"img/idyl-6535.jpg","series":"idyl","name":"Idyl/IMG_6535 esra.jpeg","from":"dropbox","hidden":false,"w":2000,"h":1334},{"id":"idyl-6536","src":"img/idyl-6536.jpg","series":"idyl","name":"Idyl/IMG_6536 esra.jpeg","from":"dropbox","hidden":false,"w":2000,"h":1383},{"id":"idyl-6537","src":"img/idyl-6537.jpg","series":"idyl","name":"Idyl/IMG_6537 esra.jpeg","from":"dropbox","hidden":false,"w":1334,"h":2000},{"id":"idyl-6538","src":"img/idyl-6538.jpg","series":"idyl","name":"Idyl/IMG_6538 esra.jpeg","from":"dropbox","hidden":false,"w":2000,"h":1334},{"id":"idyl-6539","src":"img/idyl-6539.jpg","series":"idyl","name":"Idyl/IMG_6539 esra.jpeg","from":"dropbox","hidden":false,"w":1334,"h":2000},{"id":"idyl-6540","src":"img/idyl-6540.jpg","series":"idyl","name":"Idyl/IMG_6540 esra.jpeg","from":"dropbox","hidden":false,"w":1334,"h":2000},{"id":"idyl-6541","src":"img/idyl-6541.jpg","series":"idyl","name":"Idyl/IMG_6541 esra.jpeg","from":"dropbox","hidden":false,"w":2000,"h":1383},{"id":"idyl-6542","src":"img/idyl-6542.jpg","series":"idyl","name":"Idyl/IMG_6542 esra.jpeg","from":"dropbox","hidden":false,"w":1334,"h":2000}]}</script>
 <script id="app">
 {
 const $=s=>document.querySelector(s);
 const esc=v=>String(v??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 let S;try{S=JSON.parse($('#state').textContent)}catch(e){S={site:{name:'Esra Pirim'},series:[],photos:[]}}
 S.site=S.site||{};S.series=S.series||[];S.photos=S.photos||[];
-let filter='all',editing=false,dirty=false,busy=false,canEdit=false,ART=null,ASSETS=null,uploadSeries='';
+let editing=false,dirty=false,busy=false,canEdit=false,ART=null,ASSETS=null,uploadSeries='';
 const PAT=[[3,0,0],[3,80,8],[3,20,0],[3,140,10],[4,0,0],[2,60,0],[3,180,0],[3,30,12],[2,90,0],[4,10,6],[3,120,0],[3,0,14]];
 const ser=id=>S.series.find(s=>s.id===id)||{id,title:'',category:''};
 const src=p=>p.asset?'/_blob/'+encodeURIComponent(p.asset):(p.src||'');
-const slug=t=>String(t).toLowerCase().normalize('NFKD').replace(/[^a-z0-9]+/g,'-').replace(/^-|-$/g,'')||'series';
+const slug=t=>String(t).toLowerCase().normalize('NFKD').replace(/[\u0300-\u036f]/g,'').replace(/[^a-z0-9]+/g,'-').replace(/^-|-$/g,'')||'project';
 const uid=()=>Math.random().toString(36).slice(2,10);
-const visible=()=>S.photos.filter(p=>(editing||!p.hidden)&&(filter==='all'||p.series===filter));
+const shown=p=>editing||!p.hidden;
+const photosOf=id=>S.photos.filter(p=>p.series===id&&shown(p));
+const route=()=>{const m=location.hash.match(/^#p-([a-z0-9-]+)$/);return m&&S.series.some(s=>s.id===m[1])?m[1]:null};
+const name=()=>S.site.name||'Esra Pirim';
 
-function cap(p){const s=ser(p.series);return `<div class="cap">${s.category?`<span class="mono">${esc(s.category)} ⁄ </span>`:''}<b>${esc(s.title||'Untitled')}</b>${s.client?` <span class="c">— ${esc(s.client)}</span>`:''}${s.credit?`<br><span class="c">${esc(s.credit)}</span>`:''}</div>`}
-
-function tile(p,i){
- const [w,top,pad]=PAT[i%PAT.length];
- const opts=S.series.map(s=>`<option value="${esc(s.id)}"${s.id===p.series?' selected':''}>${esc(s.title||'Untitled')}</option>`).join('');
- const ed=editing?`<div class="tc"><button class="btn" data-a="left" data-id="${esc(p.id)}" aria-label="Move earlier">←</button><button class="btn" data-a="right" data-id="${esc(p.id)}" aria-label="Move later">→</button><select data-a="series" data-id="${esc(p.id)}" aria-label="Series">${opts}</select><button class="btn" data-a="hide" data-id="${esc(p.id)}">${p.hidden?'Show':'Hide'}</button><button class="btn" data-a="del" data-id="${esc(p.id)}">Remove</button></div>`:'';
- return `<div class="t${p.hidden?' off':''}" style="grid-column:span ${w};margin-top:${top}px;padding-left:${pad}%">${p.hidden&&editing?'<span class="badge mono">Hidden</span>':''}<button class="img" data-open="${esc(p.id)}" aria-label="Open image"><img src="${esc(src(p))}" alt="${esc(ser(p.series).title||'Photo')}" loading="${i<6?'eager':'lazy'}"></button>${cap(p)}${ed}</div>`;
+function tile(p,i,home){
+ let [w,top,pad]=PAT[i%PAT.length];const wide=!home&&p.w&&p.h&&p.w>p.h*1.1;if(home)w=3;if(wide)w=Math.min(6,w+2);
+ const opts=S.series.map(s=>`<option value="${esc(s.id)}"${s.id===p.series?' selected':''}>${esc(s.client||s.title||'Untitled')}</option>`).join('');
+ const s=ser(p.series);
+ const ed=editing?`<div class="tc"><button class="btn" data-a="left" data-id="${esc(p.id)}" aria-label="Move earlier">←</button><button class="btn" data-a="right" data-id="${esc(p.id)}" aria-label="Move later">→</button><select data-a="series" data-id="${esc(p.id)}" aria-label="Project">${opts}</select><button class="btn" data-a="cover" data-id="${esc(p.id)}">${s.cover===p.id?'Cover ✓':'Make cover'}</button><button class="btn" data-a="hide" data-id="${esc(p.id)}">${p.hidden?'Show':'Hide'}</button><button class="btn" data-a="del" data-id="${esc(p.id)}">Remove</button></div>`:'';
+ return `<div class="t${p.hidden?' off':''}${wide?' wide':''}" style="grid-column:span ${w};margin-top:${top}px;padding-left:${pad}%">${p.hidden&&editing?'<span class="badge mono">Hidden</span>':''}<button class="img" data-open="${esc(p.id)}" aria-label="Open image"><img src="${esc(src(p))}" alt="${esc((s.client||'')+' '+(s.title||''))}" ${p.w?`width="${p.w}" height="${p.h}"`:''} loading="${i<4?'eager':'lazy'}" decoding="async"></button>${ed}</div>`;
 }
-
+function metaLine(s){return [s.category,s.credit].filter(Boolean).map(esc).join(' · ')}
+function projBlock(s){
+ const all=photosOf(s.id);if(!all.length&&!editing)return '';
+ const cov=all.find(p=>p.id===s.cover);const pick=(cov?[cov,...all.filter(p=>p!==cov)]:all).slice(0,4);
+ return `<section class="proj g" id="${esc('h-'+s.id)}"><div class="ph"><h2><a href="#p-${esc(s.id)}">${esc(s.client||s.title||'Untitled')}</a></h2><span class="meta">${s.title&&s.client?esc(s.title)+' · ':''}${metaLine(s)}</span><a class="more mono" href="#p-${esc(s.id)}">View project (${all.length}) →</a></div><div class="grid">${pick.map((p,i)=>tile(p,i,true)).join('')||'<p class="empty">No photos in this project yet.</p>'}</div></section>`;
+}
+function about(){
+ const st=S.site,ig=(st.instagram||'').replace(/^@/,'');const has=st.bio||st.email||ig||st.role;
+ if(!has&&!editing)return '';
+ return `<section class="about g" id="about"><h2>About</h2><div>${st.bio?`<p class="bio">${esc(st.bio)}</p>`:editing?'<p class="bio" style="color:var(--mute)">Add a short bio in the editor at the top.</p>':''}<dl class="mono">${st.role?`<dt>Discipline</dt><dd>${esc(st.role)}</dd>`:''}${st.email?`<dt>Email</dt><dd><a href="mailto:${esc(st.email)}">${esc(st.email)}</a></dd>`:''}${ig?`<dt>Instagram</dt><dd><a href="https://www.instagram.com/${esc(encodeURIComponent(ig))}/">@${esc(ig)}</a></dd>`:''}</dl></div></section>`;
+}
 function render(){
- const st=S.site,list=visible();
- const used=S.series.filter(s=>S.photos.some(p=>p.series===s.id&&(editing||!p.hidden)));
+ const r=route(),st=S.site;
+ const live=S.series.filter(s=>editing||photosOf(s.id).length);
  const hasAbout=st.bio||st.email||st.instagram||st.role;
- const ig=(st.instagram||'').replace(/^@/,'');
- $('#root').innerHTML=`
- <header class="g"><a class="mark" href="#">${esc(st.name||'Esra Pirim')}</a><nav class="mono"><a href="#work">Work</a>${hasAbout||editing?'<a href="#about">About</a>':''}</nav></header>
- <div class="intro g" id="work"><h1>${esc(st.name||'Esra Pirim')}</h1>${st.role?`<p>${esc(st.role)}</p>`:''}</div>
- ${editing?editor():''}
- ${used.length>1?`<div class="filters g mono" role="group" aria-label="Filter by series"><button aria-pressed="${filter==='all'}" data-f="all">All work</button>${used.map(s=>`<button aria-pressed="${filter===s.id}" data-f="${esc(s.id)}">${esc(s.title||'Untitled')}</button>`).join('')}</div>`:''}
- <main class="grid g">${list.length?list.map(tile).join(''):`<p class="empty">${editing?'No photos yet. Drop images anywhere on the page or use Upload below.':'New work coming soon.'}</p>`}</main>
- ${hasAbout||editing?`<section class="about g" id="about"><h2>About</h2><div>${st.bio?`<p class="bio">${esc(st.bio)}</p>`:editing?'<p class="bio" style="color:var(--mute)">Add a short bio in the editor above.</p>':''}<dl class="mono">${st.role?`<dt>Discipline</dt><dd>${esc(st.role)}</dd>`:''}${st.email?`<dt>Email</dt><dd><a href="mailto:${esc(st.email)}">${esc(st.email)}</a></dd>`:''}${ig?`<dt>Instagram</dt><dd><a href="https://www.instagram.com/${esc(encodeURIComponent(ig))}/">@${esc(ig)}</a></dd>`:''}</dl></div></section>`:''}
- <footer class="g mono"><span>© ${new Date().getFullYear()} ${esc(st.name||'Esra Pirim')}</span><span>esrapirim.com</span></footer>
- ${canEdit?edbar():''}`;
+ let main;
+ if(r){const s=ser(r),list=photosOf(r),i=live.findIndex(x=>x.id===r),nx=live[(i+1)%live.length],pv=live[(i-1+live.length)%live.length];
+  main=`<div class="pt g"><a class="back mono" href="#">← All work</a><h1>${esc(s.client||s.title||'Untitled')}</h1><dl class="mono">${s.title&&s.client?`<dt>Project</dt><dd>${esc(s.title)}</dd>`:''}${s.category?`<dt>Type</dt><dd>${esc(s.category)}</dd>`:''}${s.credit?`<dt>Credits</dt><dd>${esc(s.credit)}</dd>`:''}<dt>Images</dt><dd>${list.length}</dd></dl></div>
+  ${editing?editor():''}
+  <main class="grid g">${list.length?list.map(tile).join(''):'<p class="empty">No photos in this project yet.</p>'}</main>
+  ${live.length>1?`<nav class="next g mono" aria-label="Projects"><a href="#p-${esc(pv.id)}">← ${esc(pv.client||pv.title)}</a><a href="#p-${esc(nx.id)}">${esc(nx.client||nx.title)} →</a></nav>`:''}`;
+ }else{
+  main=`<div class="intro g" id="work"><h1>${esc(name())}</h1>${st.role?`<p>${esc(st.role)}</p>`:''}<div class="index mono">${live.map(s=>`<a href="#p-${esc(s.id)}">${esc(s.client||s.title||'Untitled')}<sup>${photosOf(s.id).length}</sup></a>`).join('')}</div></div>
+  ${editing?editor():''}
+  ${live.length?live.map(projBlock).join(''):`<p class="empty g">${editing?'No photos yet. Drop images anywhere on the page or use Upload below.':'New work coming soon.'}</p>`}
+  ${about()}`;
+ }
+ $('#root').innerHTML=`<header class="g"><a class="mark" href="#">${esc(name())}</a><nav class="mono"><a href="#"${r?'':' aria-current="page"'}>Work</a>${hasAbout||editing?'<a href="#about">About</a>':''}</nav></header>${main}<footer class="g mono"><span>© ${new Date().getFullYear()} ${esc(name())}</span><span>esrapirim.com</span></footer>${canEdit?edbar():''}`;
  document.body.classList.toggle('editing',editing);
+ document.title=r?`${ser(r).client||ser(r).title} — ${name()}`:name();
 }
-
 function editor(){
  const st=S.site;
  return `<div class="ed g"><div><h3>Site</h3><div class="row">
  <label>Name<input id="f-name" data-k="name" value="${esc(st.name)}"></label>
- <label>Discipline<input id="f-role" data-k="role" value="${esc(st.role)}" placeholder="e.g. Fashion stylist, Amsterdam"></label>
+ <label>Discipline<input id="f-role" data-k="role" value="${esc(st.role)}" placeholder="e.g. Stylist, Amsterdam"></label>
  <label>Email<input id="f-email" data-k="email" type="email" value="${esc(st.email)}"></label>
  <label>Instagram<input id="f-ig" data-k="instagram" value="${esc(st.instagram)}" placeholder="@handle"></label></div>
  <label style="margin-top:8px">Bio<textarea id="f-bio" data-k="bio" rows="4">${esc(st.bio)}</textarea></label></div>
- <div><h3>Series</h3><div class="rows">${S.series.map(s=>`<div class="row">
- <label>Title<input id="s-${esc(s.id)}-title" data-s="${esc(s.id)}" data-sk="title" value="${esc(s.title)}"></label>
- <label>Category<input id="s-${esc(s.id)}-cat" data-s="${esc(s.id)}" data-sk="category" value="${esc(s.category)}" placeholder="Editorial"></label>
- <label>Client / publication<input id="s-${esc(s.id)}-client" data-s="${esc(s.id)}" data-sk="client" value="${esc(s.client)}"></label>
- <label>Credits<input id="s-${esc(s.id)}-credit" data-s="${esc(s.id)}" data-sk="credit" value="${esc(s.credit)}" placeholder="Photography …"></label></div>`).join('')}
- <div><button class="btn" data-a="newseries" style="border:1px solid var(--line)">+ New series</button></div></div></div></div>`;
+ <div><h3>Projects (top to bottom)</h3><div class="rows">${S.series.map((s,k)=>`<div class="row">
+ <label>Client<input id="s-${esc(s.id)}-client" data-s="${esc(s.id)}" data-sk="client" value="${esc(s.client)}"></label>
+ <label>Project title<input id="s-${esc(s.id)}-title" data-s="${esc(s.id)}" data-sk="title" value="${esc(s.title)}"></label>
+ <label>Type<input id="s-${esc(s.id)}-cat" data-s="${esc(s.id)}" data-sk="category" value="${esc(s.category)}" placeholder="Editorial"></label>
+ <label>Credits<input id="s-${esc(s.id)}-credit" data-s="${esc(s.id)}" data-sk="credit" value="${esc(s.credit)}" placeholder="Photography …"></label>
+ <div class="tc"><button class="btn" data-a="sup" data-sid="${esc(s.id)}" aria-label="Move project up"${k?'':' disabled'}>↑</button><button class="btn" data-a="sdown" data-sid="${esc(s.id)}" aria-label="Move project down"${k<S.series.length-1?'':' disabled'}>↓</button></div></div>`).join('')}
+ <div><button class="btn" data-a="newseries" style="border:1px solid var(--line)">+ New project</button></div></div></div></div>`;
 }
-
 function edbar(){
- const opts=S.series.map(s=>`<option value="${esc(s.id)}"${s.id===uploadSeries?' selected':''}>${esc(s.title||'Untitled')}</option>`).join('');
+ const opts=S.series.map(s=>`<option value="${esc(s.id)}"${s.id===uploadSeries?' selected':''}>${esc(s.client||s.title||'Untitled')}</option>`).join('');
  if(!editing)return `<div class="edbar g"><span class="st">You can edit this site.</span><button class="btn solid" data-a="edit">Edit site</button></div>`;
- return `<div class="edbar g"><label>Add to <select id="up-series">${opts}<option value="__new"${uploadSeries==='__new'?' selected':''}>New series…</option></select></label>
+ return `<div class="edbar g"><label>Add to <select id="up-series">${opts}<option value="__new"${uploadSeries==='__new'?' selected':''}>New project…</option></select></label>
  <label class="btn" for="up-files" style="border:1px solid currentColor">Upload photos</label><input id="up-files" type="file" accept="image/jpeg,image/png,image/webp" multiple hidden>
  <span class="st" id="st">${dirty?'Unsaved changes':'All changes saved'}</span>
  <button class="btn" data-a="done">Close</button><button class="btn solid" data-a="save"${!dirty||busy?' disabled':''}>Save</button></div>`;
 }
-
 function setStatus(t){const e=$('#st');if(e)e.textContent=t}
 function mark(){dirty=true;setStatus('Unsaved changes');const b=document.querySelector('[data-a=save]');if(b)b.disabled=busy}
-
 async function shrink(file){
  const bmp=await createImageBitmap(file);
  const k=Math.min(1,2000/Math.max(bmp.width,bmp.height));
  const c=document.createElement('canvas');c.width=Math.round(bmp.width*k);c.height=Math.round(bmp.height*k);
  c.getContext('2d').drawImage(bmp,0,0,c.width,c.height);bmp.close?.();
- return await new Promise((r,j)=>c.toBlob(b=>b?r(b):j(new Error('encode')),'image/jpeg',.8));
+ const blob=await new Promise((r,j)=>c.toBlob(b=>b?r(b):j(new Error('encode')),'image/jpeg',.8));
+ return {blob,w:c.width,h:c.height};
 }
-
 async function upload(files){
  if(!ASSETS||busy)return;
  files=[...files].filter(f=>/^image\/(jpeg|png|webp)$/.test(f.type));
  if(!files.length){setStatus('Only JPG, PNG or WebP images can be added.');return}
- let sid=uploadSeries||S.series[0]?.id;
- if(!sid||sid==='__new'){const id=slug('new series')+'-'+uid();S.series.push({id,title:'New series',category:'',client:'',credit:''});sid=id;uploadSeries=id}
+ let sid=uploadSeries||route()||S.series[0]?.id;
+ if(!sid||sid==='__new'){const id='p'+uid();S.series.push({id,client:'New project',title:'',category:'',credit:''});sid=id;uploadSeries=id}
  busy=true;let n=0,fail=0;
  for(const f of files){
   setStatus(`Uploading ${n+fail+1} of ${files.length}…`);
-  try{const blob=await shrink(f);const r=await ASSETS.upload(blob,{type:'image/jpeg'});
-   S.photos.unshift({id:uid(),asset:r.id,series:sid,name:f.name,from:'upload',hidden:false});n++;
+  try{const {blob,w,h}=await shrink(f);const r=await ASSETS.upload(blob,{type:'image/jpeg'});
+   S.photos.unshift({id:uid(),asset:r.id,series:sid,name:f.name,from:'upload',hidden:false,w,h});n++;
   }catch(e){fail++;console.log('upload failed',e?.code||e)}
  }
  busy=false;if(n){dirty=true;render()}
- setStatus(`${n} added${fail?`, ${fail} failed (${fail===files.length?'check the file and try again':'try those again'})`:''}. Press Save to publish.`);
-}
-
-function docHTML(){
- const head=[...document.querySelectorAll('title,meta[name^="claude:"],link[href*="fonts.g"]')].map(e=>e.outerHTML).join('');
- const json=JSON.stringify(S).replace(/</g,'\\u003c');
- return SKEL_OPEN+head+'<style id="css">'+$('#css').textContent+'</style><div id="root"></div><script type="application/json" id="st'+'ate">'+json+'<\/script><script id="app">'+$('#app').textContent+'<\/script></body></html>';
+ setStatus(`${n} added${fail?`, ${fail} failed (try ${fail===1?'it':'those'} again)`:''}. Press Save to publish.`);
 }
 const SKEL_OPEN='<!doctype html><html><head><meta charset=utf8><meta name=viewport content="width=device-width,initial-scale=1,viewport-fit=cover"><style>'+(document.head.querySelector('style')?.textContent||'')+'</style></head><body>';
-
+function docHTML(){
+ const head=[...document.querySelectorAll('meta[name^="claude:"],link[href*="fonts.g"]')].map(e=>e.outerHTML).join('');
+ const json=JSON.stringify(S).replace(/</g,'\\u003c');
+ return SKEL_OPEN+'<title>'+esc(name())+'</title>'+head+'<style id="css">'+$('#css').textContent+'</style><div id="root"></div><script type="application/json" id="st'+'ate">'+json+'<\/script><script id="app">'+$('#app').textContent+'<\/script></body></html>';
+}
 async function save(){
  if(!ART||busy||!dirty)return;busy=true;setStatus('Saving…');
  try{await ART.publish(docHTML());dirty=false;setStatus('Saved')}
  catch(e){const c=e?.code;setStatus(c==='conflict'?'Someone else saved at the same time; the page reloads to their version.':c==='not_writer'||c==='not_granted'?'You need edit access to save.':'Saving failed. Try again.')}
  busy=false;const b=document.querySelector('[data-a=save]');if(b)b.disabled=!dirty;
 }
-
 document.addEventListener('click',e=>{
- const f=e.target.closest('[data-f]');if(f){filter=f.dataset.f;render();return}
  const o=e.target.closest('[data-open]');if(o){openLB(o.dataset.open);return}
  const a=e.target.closest('[data-a]');if(!a)return;
- const act=a.dataset.a,i=S.photos.findIndex(p=>p.id===a.dataset.id);
+ const act=a.dataset.a,i=S.photos.findIndex(p=>p.id===a.dataset.id),si=S.series.findIndex(s=>s.id===a.dataset.sid);
  if(act==='edit'){editing=true;render()}
  else if(act==='done'){editing=false;render()}
  else if(act==='save')save();
- else if(act==='newseries'){S.series.push({id:'s-'+uid(),title:'New series',category:'',client:'',credit:''});mark();render()}
+ else if(act==='newseries'){S.series.push({id:'p'+uid(),client:'New project',title:'',category:'',credit:''});mark();render()}
+ else if((act==='sup'||act==='sdown')&&si>-1){const j=act==='sup'?si-1:si+1;if(j<0||j>=S.series.length)return;[S.series[si],S.series[j]]=[S.series[j],S.series[si]];mark();render()}
  else if(i>-1){const p=S.photos[i];
-  if(act==='left'&&i>0)[S.photos[i-1],S.photos[i]]=[p,S.photos[i-1]];
-  else if(act==='right'&&i<S.photos.length-1)[S.photos[i+1],S.photos[i]]=[p,S.photos[i+1]];
+  const sib=S.photos.map((q,k)=>[q,k]).filter(([q])=>q.series===p.series);const pos=sib.findIndex(([q])=>q===p);
+  if(act==='left'&&pos>0){const k=sib[pos-1][1];[S.photos[k],S.photos[i]]=[p,S.photos[k]]}
+  else if(act==='right'&&pos<sib.length-1){const k=sib[pos+1][1];[S.photos[k],S.photos[i]]=[p,S.photos[k]]}
   else if(act==='hide')p.hidden=!p.hidden;
+  else if(act==='cover'){const s=S.series.find(s=>s.id===p.series);if(s)s.cover=p.id}
   else if(act==='del'){if(a.dataset.sure){S.photos.splice(i,1)}else{a.dataset.sure=1;a.textContent='Sure?';return}}
   else return;
   mark();render()}
@@ -222,13 +241,14 @@ document.addEventListener('input',e=>{
 ['dragenter','dragover'].forEach(ev=>document.addEventListener(ev,e=>{if(editing&&e.dataTransfer?.types?.includes('Files')){e.preventDefault();document.body.classList.add('drop')}}));
 ['dragleave','drop'].forEach(ev=>document.addEventListener(ev,e=>{document.body.classList.remove('drop');if(ev==='drop'&&editing){e.preventDefault();upload(e.dataTransfer.files)}}));
 window.addEventListener('beforeunload',e=>{if(dirty){e.preventDefault()}});
+window.addEventListener('hashchange',()=>{document.querySelector('.lb')?.remove();document.body.style.overflow='';render();if(location.hash!=='#about')scrollTo(0,0);else $('#about')?.scrollIntoView()});
 
 let lbKey=null;
 function openLB(id){
  const p0=S.photos.find(p=>p.id===id);if(!p0)return;
- const set=S.photos.filter(p=>p.series===p0.series&&(editing||!p.hidden));const s=ser(p0.series);
- const d=document.createElement('div');d.className='lb';d.setAttribute('role','dialog');d.setAttribute('aria-modal','true');d.setAttribute('aria-label',s.title||'Photo');
- d.innerHTML=`<div class="bar g"><div class="ttl"><span class="mono">${esc(s.category||'')}${s.category?' ⁄ ':''}</span><b>${esc(s.title||'Untitled')}</b> <span class="mono" id="lbn"></span></div><button class="btn" data-lb="-1" aria-label="Previous">←</button><button class="btn" data-lb="1" aria-label="Next">→</button><button class="btn" data-lb="x">Close</button></div><div class="rail">${set.map(p=>`<figure><img src="${esc(src(p))}" alt="${esc(s.title||'Photo')}" loading="lazy"></figure>`).join('')}</div>`;
+ const set=photosOf(p0.series);const s=ser(p0.series);
+ const d=document.createElement('div');d.className='lb';d.setAttribute('role','dialog');d.setAttribute('aria-modal','true');d.setAttribute('aria-label',s.client||s.title||'Photo');
+ d.innerHTML=`<div class="bar g"><div class="ttl"><b>${esc(s.client||s.title||'Untitled')}</b>${s.title&&s.client?` <span style="color:var(--mute)">${esc(s.title)}</span>`:''} <span class="mono" id="lbn"></span></div><button class="btn" data-lb="-1" aria-label="Previous">←</button><button class="btn" data-lb="1" aria-label="Next">→</button><button class="btn" data-lb="x">Close</button></div><div class="rail">${set.map(p=>`<figure><img src="${esc(src(p))}" alt="${esc(s.client||'Photo')}" loading="lazy"></figure>`).join('')}</div>`;
  document.body.append(d);document.body.style.overflow='hidden';
  const rail=d.querySelector('.rail'),n=d.querySelector('#lbn');
  const idx=()=>Math.round(rail.scrollLeft/rail.clientWidth);
@@ -241,11 +261,10 @@ function openLB(id){
  document.addEventListener('keydown',lbKey);
  requestAnimationFrame(()=>{rail.children[set.indexOf(p0)]?.scrollIntoView({inline:'center',block:'nearest'});upd();d.querySelector('[data-lb=x]').focus()});
 }
-
 render();
 (async()=>{try{
  const [a,as]=await Promise.all([window.claude?.use?.('artifact'),window.claude?.use?.('assets')]);
- if(a&&as){ART=a;ASSETS=as;canEdit=true;uploadSeries=S.series[0]?.id||'';render()}
+ if(a&&as){ART=a;ASSETS=as;canEdit=true;uploadSeries=route()||S.series[0]?.id||'';render()}
 }catch(e){}})();
 }
 </script>
